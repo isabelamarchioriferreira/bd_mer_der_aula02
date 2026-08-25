@@ -1,0 +1,5 @@
+id_cliente,nome,cpf,telefone,email,endereco
+1,Isabela Marchiori,611.209.160-41,(19) 98511-2148,isabela@email.com,Rua das Flores. 100
+2,Luan Santana,211.020.105-02,(19) 95632-3964,luan@email.com,Rua Central. 250
+3,Ariana Grande,345.488.471-33,(19) 99200-7895,ariana@email.com,Av. Brasil. 80
+4,Olivia Rodrigo,796.789.812-67,(19) 96484-5203,olivia@email.com,Rua do Sol. 45

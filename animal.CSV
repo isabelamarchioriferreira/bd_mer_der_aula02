@@ -1,0 +1,6 @@
+id_animal,id_cliente,id_plano,nome,especie,raca,data_nasc
+1,1,1,Bibi,Cachorro,Shih-tzu,06/11/2022
+2,1,2,Junior,Gato,Siames,21/10/2024
+3,2,1,Max,Cachorro,Golden Retriever,01/09/2026
+4,3,3,Jujuba,Gato,Persa,11/11/2021
+5,4,2,Guga,Cachorro,Poodle,23/03/2020
